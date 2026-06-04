@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tadarus</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <img src="images/star.png" class="star star1">
+  <img src="images/star.png" class="star star2">
+  <img src="images/star.png" class="star star3">
+  <img src="images/star.png" class="star star4">
+
+  <div class="phone-container tadarus-page">
+
+    <a href="dashboard.html" class="back-icon">
+  <img src="images/back.png" alt="Back">
+</a>
+
+<a href="dashboard.html" class="back-icon">
+  <img src="images/back.png" alt="Back">
+</a>
+
+    <h1 class="page-title">Tadarus</h1>
+    <p class="date-text">11 May 2026</p>
+
+    <div class="quran-progress-box">
+      <p>Quran Progress</p>
+      <div id="quranProgress">0/604 pages</div>
+    </div>
+
+    <div class="tadarus-input-box">
+      <label>Pages</label>
+      <input type="number" id="pagesInput" placeholder="Insert Pages">
+      <button onclick="addPages()">Submit</button>
+    </div>
+    
+<div class="streak-box" id="streakText">
+  🔥 0 Days Streak
+</div>
+  </div>
+
+  <script type="module" src="tadarus.js"></script>
+</body>
+</html>

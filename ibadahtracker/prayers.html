@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prayers</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <img src="images/star.png" class="star star1">
+  <img src="images/star.png" class="star star2">
+  <img src="images/star.png" class="star star3">
+  <img src="images/star.png" class="star star4">
+
+  <div class="phone-container prayers-page">
+
+   <a href="dashboard.html" class="back-icon">
+  <img src="images/back.png" alt="Back">
+</a>
+
+<h1 class="page-title">Prayers</h1>
+<p class="date-text" id="dateText"></p>
+
+<div class="prayer-box">
+
+  <label class="prayer-item">
+    <input type="checkbox" class="prayer-check"> Fajr
+  </label>
+
+  <label class="prayer-item">
+    <input type="checkbox" class="prayer-check"> Dhuhr
+  </label>
+
+  <label class="prayer-item">
+    <input type="checkbox" class="prayer-check"> Asr
+  </label>
+
+  <label class="prayer-item">
+    <input type="checkbox" class="prayer-check"> Maghrib
+  </label>
+
+  <label class="prayer-item">
+    <input type="checkbox" class="prayer-check"> Isha
+  </label>
+
+  <label class="prayer-item">
+    <input type="checkbox" class="prayer-check"> Tahajjud
+  </label>
+
+  <label class="prayer-item">
+    <input type="checkbox" class="prayer-check"> Dhuha
+  </label>
+
+</div>
+
+<div class="progress-prayer" id="progressText">
+  0/7
+</div>
+
+<div class="streak-box" id="streakText">
+  🔥 0 Days Streak
+</div>
+
+  </div>
+
+  <script type="module" src="prayers.js"></script>
+  
+</body>
+</html>
